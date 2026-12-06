@@ -1,0 +1,13 @@
+{% assign story = include.post %}
+<article class="card story-card{% if include.featured %} story-card-featured{% endif %}">
+  {% if story.image %}
+    <a class="story-cover" href="{{ story.url | relative_url }}" aria-label="{{ story.title | escape }}" tabindex="-1">
+      <img src="{{ story.image | relative_url }}" alt="" {% if include.featured %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+    </a>
+  {% endif %}
+  <div class="card-body">
+    <h2 class="card-title"><a class="text-dark" href="{{ story.url | relative_url }}">{{ story.title | escape }}</a></h2>
+    <p class="card-text">{{ story.description | default: story.excerpt | strip_html | strip | truncatewords: 34 | escape }}</p>
+    {% include post-meta.html post=story %}
+  </div>
+</article>

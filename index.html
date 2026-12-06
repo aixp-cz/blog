@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<header class="mainheading blog-heading">
+  <h1 class="sitetitle">{{ site.title | escape }}</h1>
+  <p class="lead">{{ site.description | escape }}</p>
+</header>
+
+{% assign featured_post = site.posts | where: 'featured', true | first %}
+{% if featured_post %}
+  {% include postbox.html post=featured_post featured=true %}
+{% endif %}
+
+<div class="row listrecent">
+  {% for post in site.posts %}
+    {% unless post.url == featured_post.url %}
+      <div class="col-md-6 col-lg-4 mb-4">
+        {% include postbox.html post=post %}
+      </div>
+    {% endunless %}
+  {% else %}
+    <p class="col">První příspěvky připravujeme.</p>
+  {% endfor %}
+</div>

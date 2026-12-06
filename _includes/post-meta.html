@@ -1,0 +1,4 @@
+<p class="post-meta">
+  {% if include.post.author %}<span>{{ include.post.author | escape }}</span>{% endif %}
+  <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: '%-d. %-m. %Y' }}</time>
+</p>

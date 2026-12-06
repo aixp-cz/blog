@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="blog-post">
+  <header class="mainheading post-heading">
+    <a class="post-back" href="{{ '/' | relative_url }}">← Blog AIXP</a>
+    <h1 class="posttitle">{{ page.title | escape }}</h1>
+    {% include post-meta.html post=page %}
+  </header>
+  {% if page.image %}
+    <figure class="post-cover">
+      <img class="featured-image img-fluid" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" fetchpriority="high">
+      {% if page.image_credit %}<figcaption>{{ page.image_credit | escape }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
+  <div class="article-post">
+    {{ content }}
+  </div>
+</article>

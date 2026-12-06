@@ -1,0 +1,24 @@
+title: Blog AIXP
+description: Příběhy z hodinových experimentů s umělou inteligencí.
+url: https://aixp.cz
+baseurl: /blog
+lang: cs
+timezone: Europe/Prague
+permalink: /:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

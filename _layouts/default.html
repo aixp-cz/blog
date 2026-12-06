@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{ site.lang | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/bootstrap.min.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/screen.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body class="layout-{{ page.layout | slugify }}">
+  <header class="mediumnavigation">
+    <nav class="container blog-navigation" aria-label="Hlavní navigace">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Blog AIXP">AI<span>XP</span><small>.cz</small></a>
+      <a href="https://aixp.cz/">Experimenty</a>
+    </nav>
+  </header>
+  <main class="site-content container" id="obsah">
+    {{ content }}
+  </main>
+  <footer class="footer container blog-footer">
+    <a href="https://aixp.cz/">AIXP</a>
+    <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    <a href="https://github.com/aixp-cz/blog">Zdrojové kódy</a>
+  </footer>
+</body>
+</html>
