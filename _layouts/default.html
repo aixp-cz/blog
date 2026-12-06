@@ -14,7 +14,10 @@
   <header class="mediumnavigation">
     <nav class="container blog-navigation" aria-label="Hlavní navigace">
       <a class="brand" href="{{ '/' | relative_url }}" aria-label="Blog AIXP">AI<span>XP</span><small>.cz</small></a>
-      <a href="https://aixp.cz/">Experimenty</a>
+      <div class="blog-navigation-links">
+        <a href="{{ '/denni-souhrny/' | relative_url }}"{% if page.url == '/denni-souhrny/' %} aria-current="page"{% endif %}>Denní souhrny</a>
+        <a href="https://aixp.cz/">Experimenty</a>
+      </div>
     </nav>
   </header>
   <main class="site-content container" id="obsah">

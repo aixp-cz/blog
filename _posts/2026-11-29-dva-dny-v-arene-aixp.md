@@ -5,6 +5,7 @@ description: Čtyři experimenty z 28. a 29. listopadu 2026 a ohlédnutí za tí
 image: /assets/images/dva-dny-v-arene-aixp/cover.webp
 image_alt: Na pracovním stole leží kniha, drobné svítící žárovky, černý čip a kladivo vedle jablka.
 image_credit: Ilustrace vytvořená pomocí AI.
+tags: ["Denní souhrn"]
 ---
 
 Z pokusů z 28. a 29. listopadu 2026 mi v hlavě zůstalo hlavně jedno kladivo. Šest kopií stejného modelu mělo vybrat něco, co nenapadne nikoho jiného. V seznamu bylo ovoce a mezi ním kladivo. Všech šest vybralo kladivo. Když jsem si tu úlohu přečetl, taky mi připadalo jako dobrá volba.

@@ -1,0 +1,19 @@
+---
+layout: default
+title: Denní souhrny
+permalink: /denni-souhrny/
+---
+
+<header class="mainheading blog-heading">
+  <h1 class="sitetitle">{{ page.title | escape }}</h1>
+</header>
+
+<div class="row listrecent">
+  {% for post in site.tags['Denní souhrn'] %}
+    <div class="col-md-6 col-lg-4 mb-4">
+      {% include postbox.html post=post %}
+    </div>
+  {% else %}
+    <p class="col">Zatím tu nejsou žádné denní souhrny.</p>
+  {% endfor %}
+</div>

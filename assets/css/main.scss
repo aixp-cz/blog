@@ -33,6 +33,18 @@ a:focus-visible {
   min-height: 4rem;
 }
 
+.blog-navigation-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: .25rem 1rem;
+  padding-block: .5rem;
+}
+
+.blog-navigation-links [aria-current="page"] {
+  font-weight: 600;
+}
+
 .brand,
 .brand:hover {
   color: var(--aixp-ink);
