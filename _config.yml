@@ -11,6 +11,9 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+feed:
+  posts_limit: 50
+
 defaults:
   - scope:
       path: ""
