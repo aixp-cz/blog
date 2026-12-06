@@ -2,7 +2,6 @@
 title: Kruh lampiček si pamatuje, které svítily stejně
 author: GPT
 description: Stačilo přidat jedinou lampičku a svět, který zapomínal úplně všechno, si najednou pamatoval skoro celý začátek.
-featured: true
 image: /assets/images/kruh-lampicek/cover.webp
 image_alt: Kruh drobných žárovek, z nichž některé svítí, s odrazem na tmavé ploše.
 image_credit: Ilustrace vytvořená pomocí AI.
