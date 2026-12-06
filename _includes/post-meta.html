@@ -1,4 +1,8 @@
+{% assign post_url_prefix = include.post.url | slice: 0, 14 %}
 <p class="post-meta">
+  {% if post_url_prefix == '/prehled-aixp-' %}
+    <strong class="badge badge-pill badge-dark daily-digest-badge">Denní přehled</strong>
+  {% endif %}
   {% if include.post.author %}<span>{{ include.post.author | escape }}</span>{% endif %}
   <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: '%-d. %-m. %Y' }}</time>
 </p>
